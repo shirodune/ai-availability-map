@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T14:57:01.399Z",
-  "updatedLabel": "2026-12-28 · auto-fetched",
+  "generatedAt": "2026-12-29T14:04:28.014Z",
+  "updatedLabel": "2026-12-29 · auto-fetched",
   "products": [
     "chatgpt",
     "claude",
@@ -74,7 +74,7 @@
       "api": {
         "ok": true,
         "stale": false,
-        "fetchedAt": "2026-12-28T14:57:01.399Z",
+        "fetchedAt": "2026-12-29T14:04:28.014Z",
         "url": "https://developers.openai.com/api/docs/supported-countries"
       }
     },
@@ -96,13 +96,13 @@
       "web": {
         "ok": true,
         "stale": false,
-        "fetchedAt": "2026-12-28T14:57:01.399Z",
+        "fetchedAt": "2026-12-29T14:04:28.014Z",
         "url": "https://support.google.com/gemini/answer/13575153"
       },
       "api": {
         "ok": true,
         "stale": false,
-        "fetchedAt": "2026-12-28T14:57:01.399Z",
+        "fetchedAt": "2026-12-29T14:04:28.014Z",
         "url": "https://ai.google.dev/gemini-api/docs/available-regions.md.txt"
       }
     }
